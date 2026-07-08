@@ -1,5 +1,11 @@
 .venv
 .env
-archive
-./archive
+# Virtual environment and env files
+.venv
+.env
+
+# Ignore dataset/archive directory at repo root
+/archive/
+
+# Local temporary dot-archive files
 .archive
